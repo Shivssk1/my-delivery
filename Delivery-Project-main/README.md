@@ -1,5 +1,5 @@
 # Introduction
-Welcome to the Food Delivery App! This is a full-stack web application developed using the MERN (MongoDB, Express.js, React.js, Node.js) stack. The application facilitates online food ordering with separate panels for users and administrators.
+Welcome to the My Delivery App! This is a full-stack web application developed using the MERN (MongoDB, Express.js, React.js, Node.js) stack. The application facilitates online food ordering with separate panels for users and administrators.
 
 # Features
 1.User Panel:
@@ -39,8 +39,8 @@ Node.js
 MongoDB
 # Steps
 1.clone the repository
-git clone https://github.com/mayanksm404/Delivery-Project/
-cd food-delivery-app
+git clone https://github.com/Shivssk1/my-delivery.git 
+cd My-delivery-app
 
 2.Install Dependencies 
 //Install server dependencies
